@@ -2,7 +2,7 @@
 # (R) hackingyseguridad.com 2026
 # Ataque de diccionario con John the Ripper (sin OpenCL, corre en CPU pura)
 #
-# Uso: ./crack-john.sh '<hash>'
+# Uso: ./crack2.sh '<hash>'
 
 HASH="$1"
 DICCIONARIOS="claves0.txt claves.txt claves2.txt diccionario.txt"
