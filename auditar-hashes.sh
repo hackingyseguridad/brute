@@ -4,6 +4,9 @@
 # Prueba varios diccionarios uno detrás de otro hasta encontrar coincidencia.
 #
 # Uso: ./crack.sh '<hash_a_auditar>'
+# es imporante entrecomillar el hash 
+# por ejemplo:   sh hash.sh '$1$$JCuAh4K4tCYDrbQH5kM3J.'
+
 
 HASH="$1"
 DICCIONARIOS="claves0.txt claves.txt claves2.txt diccionario.txt"
