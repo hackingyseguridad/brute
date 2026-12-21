@@ -3,6 +3,7 @@
 # Ataque de diccionario con John the Ripper (sin OpenCL, corre en CPU pura)
 #
 # Uso: ./crack2.sh '<hash>'
+# por ej.:  ./crack2.sh  '$1$$JCuAh4K4tCYDrbQH5kM3J.'
 
 HASH="$1"
 DICCIONARIOS="claves0.txt claves.txt claves2.txt diccionario.txt"
